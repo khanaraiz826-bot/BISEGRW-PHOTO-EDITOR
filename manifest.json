@@ -8,5 +8,6 @@
   "short_name": "PHOTO OP",
   "start_url": "/",
   "theme_color": "#ffffff",
-  "id": "Bisegrewimageeditor.com"
+  "id": "Bisegrewimageeditor.com",
+  "description": "App to optimize and resize photos for online forms"
 }
